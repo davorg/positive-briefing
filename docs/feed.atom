@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-11-28T00:33:11Z</updated>
+  <updated>2026-11-29T00:38:01Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#6c9429020c6cc80b4581ce4dc17318ec59f0998a08af3bdc11803627ce8a297e</id>
+    <id>https://positivitybriefing.com/feed.atom#375fa52cf8747f53ea28e667de1e971f384c9eb050368c6481047c1c9f931045</id>
     <title>Useful</title>
-    <updated>2026-11-28T00:33:11Z</updated>
+    <updated>2026-11-29T00:38:01Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">When a new neighbour arrives, a brief introduction plus one specific offer—such as collecting a parcel—makes it easier for them to accept help without guessing what’s available.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A strip of masking tape labelled with a shelf’s width can help you check whether a storage box will fit before you carry it home or rearrange the cupboard.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#50dec1db46defa0b04d93a76ab55c312ce42de5c6c4dfb28b3942587f79c4f51</id>
+    <id>https://positivitybriefing.com/feed.atom#bb2fd2ce5e22dc60d2f8c1a4d2d76c72f90ac9effc345f35007150d36066cfcb</id>
     <title>Hopeful</title>
-    <updated>2026-11-28T00:33:11Z</updated>
+    <updated>2026-11-29T00:38:01Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">During the 1940s, Britain’s wartime allotments turned spare ground into food-growing plots; neighbours shared tools and know-how, showing how overlooked patches can become productive together.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">The Surrealists’ playful “exquisite corpse” game let each artist add to a shared drawing without seeing the whole; unexpected joins became part of the fun.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#e5d4539366a01e87914ca329605a0ce3e85a817a5b393f614819a06b67d69adb</id>
+    <id>https://positivitybriefing.com/feed.atom#f135624eeb52e91e7a44eb6cc72f05f1be21b05ad41bdc4c65ae85d6f47680be</id>
     <title>Action</title>
-    <updated>2026-11-28T00:33:11Z</updated>
+    <updated>2026-11-29T00:38:01Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">At home, check one frequently used drawer for a small snag—such as a loose handle or tangled cables—and spend three minutes tightening or untangling what you can by hand.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Pick a book nearby, open to any page, and retell one paragraph as a weather forecast in three sentences. Keep its facts, but change the voice.</div>
     </content>
   </entry>
 </feed>
