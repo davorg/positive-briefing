@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-11-30T00:39:16Z</updated>
+  <updated>2026-12-01T00:50:17Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#b178fcd0fdd637b8734ca25eadeb1763cd0110968b02f5d94d8f397da1bd2823</id>
+    <id>https://positivitybriefing.com/feed.atom#7ad83cd3bd56c15e4937a08ad78854241e06e8a3741fd8e425a688f03da01b3f</id>
     <title>Useful</title>
-    <updated>2026-11-30T00:39:16Z</updated>
+    <updated>2026-12-01T00:50:17Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Keep potatoes away from onions: onions release moisture and gases that can encourage potatoes to sprout sooner. Store both somewhere cool, dark and well ventilated, but separately.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A strip of masking tape on a jar can record its contents and opening date; unlike marker on glass, it peels away cleanly when the jar is washed.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#7f139d5346252b7e437b116fe6aeed70dc28d8a598b60fc17d914282a67ce788</id>
+    <id>https://positivitybriefing.com/feed.atom#b30247bd7bebd9e2c413904e969a4f2230a1f36373bd195769612e9005a577f2</id>
     <title>Hopeful</title>
-    <updated>2026-11-30T00:39:16Z</updated>
+    <updated>2026-12-01T00:50:17Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Many old clothes were kept useful through darning: visible patches and careful stitches extended a garment’s life, turning repair into a skilled craft rather than a reason to discard it.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">The Repair Café movement began in Amsterdam in 2009 and has spread internationally, bringing volunteers and neighbours together to mend household items instead of discarding them.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#54a1318e735962cad45ce93795a716e13cd36455c7b046482d0c16a553a0505c</id>
+    <id>https://positivitybriefing.com/feed.atom#ee0273dffc18c56a8a98b9890e26e99cb9d83a5b4c9062ee888fd0bb933f7b6f</id>
     <title>Action</title>
-    <updated>2026-11-30T00:39:16Z</updated>
+    <updated>2026-12-01T00:50:17Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Choose an everyday object nearby and imagine its history in three stages: who made it, who used it before you, and what small problem it helped solve.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Rub a balloon or dry comb on a jumper, then hold it near tiny paper scraps. Watch static electricity pull them towards the charged object; it takes seconds.</div>
     </content>
   </entry>
 </feed>
