@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-01T00:50:17Z</updated>
+  <updated>2026-12-02T00:45:09Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#7ad83cd3bd56c15e4937a08ad78854241e06e8a3741fd8e425a688f03da01b3f</id>
+    <id>https://positivitybriefing.com/feed.atom#00b67d49c6d5775c626e362f7c060eda664361c4c5d3bc5590f439e14b69a050</id>
     <title>Useful</title>
-    <updated>2026-12-01T00:50:17Z</updated>
+    <updated>2026-12-02T00:45:09Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A strip of masking tape on a jar can record its contents and opening date; unlike marker on glass, it peels away cleanly when the jar is washed.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A metal spoon feels colder than a wooden one in the same room because it conducts heat from your hand much faster; both are at room temperature.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#b30247bd7bebd9e2c413904e969a4f2230a1f36373bd195769612e9005a577f2</id>
+    <id>https://positivitybriefing.com/feed.atom#c4c5b5194934e35f7a875334bb3a8bfee79187d40283e73252e57ebc2339aa1e</id>
     <title>Hopeful</title>
-    <updated>2026-12-01T00:50:17Z</updated>
+    <updated>2026-12-02T00:45:09Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">The Repair Café movement began in Amsterdam in 2009 and has spread internationally, bringing volunteers and neighbours together to mend household items instead of discarding them.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Across Britain, community orchards bring neighbours together to plant and care for fruit trees, turning shared land into a source of food, skills and conversation.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#ee0273dffc18c56a8a98b9890e26e99cb9d83a5b4c9062ee888fd0bb933f7b6f</id>
+    <id>https://positivitybriefing.com/feed.atom#69c58a4dbbe18aa6e1a55086ea556ef45695b13a6e89567bcdfc6cdd7ddc8edc</id>
     <title>Action</title>
-    <updated>2026-12-01T00:50:17Z</updated>
+    <updated>2026-12-02T00:45:09Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Rub a balloon or dry comb on a jumper, then hold it near tiny paper scraps. Watch static electricity pull them towards the charged object; it takes seconds.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Pick an everyday object nearby and imagine its history: name one person whose unnoticed skill might have made it, from a potter to a printer.</div>
     </content>
   </entry>
 </feed>
