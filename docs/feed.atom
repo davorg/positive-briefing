@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-02T00:45:09Z</updated>
+  <updated>2026-12-03T00:47:46Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#00b67d49c6d5775c626e362f7c060eda664361c4c5d3bc5590f439e14b69a050</id>
+    <id>https://positivitybriefing.com/feed.atom#387a9adf638fcd0118d5f93eb958450e8bf547206cad151e0857ba0d8f0054be</id>
     <title>Useful</title>
-    <updated>2026-12-02T00:45:09Z</updated>
+    <updated>2026-12-03T00:47:46Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A metal spoon feels colder than a wooden one in the same room because it conducts heat from your hand much faster; both are at room temperature.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">In a spreadsheet, freeze the top row before scrolling: the column headings stay visible, making long lists much easier to check.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#c4c5b5194934e35f7a875334bb3a8bfee79187d40283e73252e57ebc2339aa1e</id>
+    <id>https://positivitybriefing.com/feed.atom#a165f33e06c5d834d093b21094ffc7780f14f21ff63ee71d89472b6adcd0494d</id>
     <title>Hopeful</title>
-    <updated>2026-12-02T00:45:09Z</updated>
+    <updated>2026-12-03T00:47:46Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Across Britain, community orchards bring neighbours together to plant and care for fruit trees, turning shared land into a source of food, skills and conversation.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">During the Second World War, Britain’s codebreakers included linguists, mathematicians and crossword enthusiasts; their varied skills helped crack Enigma messages at Bletchley Park.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#69c58a4dbbe18aa6e1a55086ea556ef45695b13a6e89567bcdfc6cdd7ddc8edc</id>
+    <id>https://positivitybriefing.com/feed.atom#4a48e5f3b1781e5ec230b3ef7fa13b79f07893508ce52e3b182eda38bd390b75</id>
     <title>Action</title>
-    <updated>2026-12-02T00:45:09Z</updated>
+    <updated>2026-12-03T00:47:46Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Pick an everyday object nearby and imagine its history: name one person whose unnoticed skill might have made it, from a potter to a printer.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Before cooking, check the fridge for a nearly empty jar of mustard or jam; stir in a splash of vinegar and use it as a quick salad dressing.</div>
     </content>
   </entry>
 </feed>
