@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-03T00:47:46Z</updated>
+  <updated>2026-12-04T00:57:02Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#387a9adf638fcd0118d5f93eb958450e8bf547206cad151e0857ba0d8f0054be</id>
+    <id>https://positivitybriefing.com/feed.atom#c2a4aa1e2163e47704d53d08002a5cccf1d0133a46abacaf885f0995fd3a91a7</id>
     <title>Useful</title>
-    <updated>2026-12-03T00:47:46Z</updated>
+    <updated>2026-12-04T00:57:02Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">In a spreadsheet, freeze the top row before scrolling: the column headings stay visible, making long lists much easier to check.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Keep potatoes in a cool, dark, well-ventilated place, away from onions; light can turn them green and encourage bitter-tasting compounds to form.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#a165f33e06c5d834d093b21094ffc7780f14f21ff63ee71d89472b6adcd0494d</id>
+    <id>https://positivitybriefing.com/feed.atom#b091d82758a0af4b047c469d3c3ba5e27123e02c00c858bb0d1a1f540fd409b9</id>
     <title>Hopeful</title>
-    <updated>2026-12-03T00:47:46Z</updated>
+    <updated>2026-12-04T00:57:02Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">During the Second World War, Britain’s codebreakers included linguists, mathematicians and crossword enthusiasts; their varied skills helped crack Enigma messages at Bletchley Park.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Community fridges let neighbours share surplus food locally, turning perfectly good groceries that might otherwise be wasted into useful meals for someone nearby.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#4a48e5f3b1781e5ec230b3ef7fa13b79f07893508ce52e3b182eda38bd390b75</id>
+    <id>https://positivitybriefing.com/feed.atom#9602e225fddf902417cbf6af78e4ef5ff3323906535d5018a9f435614b7cec2d</id>
     <title>Action</title>
-    <updated>2026-12-03T00:47:46Z</updated>
+    <updated>2026-12-04T00:57:02Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Before cooking, check the fridge for a nearly empty jar of mustard or jam; stir in a splash of vinegar and use it as a quick salad dressing.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">At your local library, check the noticeboard for a community event and straighten any slipped leaflets so the next visitor can find them easily.</div>
     </content>
   </entry>
 </feed>
