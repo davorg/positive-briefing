@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-04T00:57:02Z</updated>
+  <updated>2026-12-05T00:34:16Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#c2a4aa1e2163e47704d53d08002a5cccf1d0133a46abacaf885f0995fd3a91a7</id>
+    <id>https://positivitybriefing.com/feed.atom#00c9d083805b28f6d6f67785cbb3dd9446641c3b94508716a905a706c8488e98</id>
     <title>Useful</title>
-    <updated>2026-12-04T00:57:02Z</updated>
+    <updated>2026-12-05T00:34:16Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Keep potatoes in a cool, dark, well-ventilated place, away from onions; light can turn them green and encourage bitter-tasting compounds to form.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Libraries often lend more than books: many have tool libraries, seed collections or museum passes. Check the catalogue before buying or borrowing something elsewhere.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#b091d82758a0af4b047c469d3c3ba5e27123e02c00c858bb0d1a1f540fd409b9</id>
+    <id>https://positivitybriefing.com/feed.atom#14edd6071bc7bfca8f69719fbca099f576bb1aa28ccb8ba6dd24801dd84d8fe9</id>
     <title>Hopeful</title>
-    <updated>2026-12-04T00:57:02Z</updated>
+    <updated>2026-12-05T00:34:16Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Community fridges let neighbours share surplus food locally, turning perfectly good groceries that might otherwise be wasted into useful meals for someone nearby.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Free software such as LibreOffice lets people write, calculate and share documents without a paid subscription, showing how collaborative digital tools can widen access.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#9602e225fddf902417cbf6af78e4ef5ff3323906535d5018a9f435614b7cec2d</id>
+    <id>https://positivitybriefing.com/feed.atom#3d2889e5a97343a9e42c18f04e99d4de8b3e068b97ba3632e71f256943d45577</id>
     <title>Action</title>
-    <updated>2026-12-04T00:57:02Z</updated>
+    <updated>2026-12-05T00:34:16Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">At your local library, check the noticeboard for a community event and straighten any slipped leaflets so the next visitor can find them easily.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Use a few minutes to turn a soft apple into a quick snack: cut away any bruised patch, slice the rest, and eat it now.</div>
     </content>
   </entry>
 </feed>
