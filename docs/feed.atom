@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-07T00:37:21Z</updated>
+  <updated>2026-12-08T00:34:23Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#e2433fe0a43e84775770522b556c9aa0ddeb25737395fe89b697dc022475ad91</id>
+    <id>https://positivitybriefing.com/feed.atom#c2a9317c1b349d31d13cfc1f13ec54ca0b0cb20723f4a9607add55b618ad48df</id>
     <title>Useful</title>
-    <updated>2026-12-07T00:37:21Z</updated>
+    <updated>2026-12-08T00:34:23Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">In most browsers, Ctrl+L on Windows or Command+L on Mac jumps straight to the address bar, ready for a web address or search.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Testing yourself from memory—by closing the book and recalling the main points—usually strengthens learning more than simply rereading the same passage.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#580a5b861aa000b85eee446c04530a5f3582247c8ecc2106d17bab3142a146de</id>
+    <id>https://positivitybriefing.com/feed.atom#6ce511ab9de3d37925a2c7ca2480e7be5fde4f0340ed6ac6f70bf5d2c2c7b90d</id>
     <title>Hopeful</title>
-    <updated>2026-12-07T00:37:21Z</updated>
+    <updated>2026-12-08T00:34:23Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">The Oxford English Dictionary grew through contributions from thousands of volunteer readers, whose slips documenting word use helped make a vast, collaborative record of English.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">The Harlem Renaissance brought writers, musicians and visual artists into a lively creative exchange; their work helped reshape American culture and still travels widely.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#869758270b854eb6537a210f67a0f4bac75a9d9089e2d35f37bce19effa83f0d</id>
+    <id>https://positivitybriefing.com/feed.atom#02d2cd55add539ce4c41a58517d8b55d8a6678cda50d6140ce02d039bc8683bf</id>
     <title>Action</title>
-    <updated>2026-12-07T00:37:21Z</updated>
+    <updated>2026-12-08T00:34:23Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Spend four minutes clearing one small surface at home: return stray items to their usual places and leave the space ready for its next use.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Try a tiny sound experiment: tap a mug gently with a spoon, then add water and tap again. Notice how the pitch changes as the mug’s vibration changes.</div>
     </content>
   </entry>
 </feed>
