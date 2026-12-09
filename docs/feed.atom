@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-08T00:34:23Z</updated>
+  <updated>2026-12-09T00:34:37Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#c2a9317c1b349d31d13cfc1f13ec54ca0b0cb20723f4a9607add55b618ad48df</id>
+    <id>https://positivitybriefing.com/feed.atom#f578587f67cab8c1828f2f97aae0dfaecc11c2f4333ce107f1fa93398fe15833</id>
     <title>Useful</title>
-    <updated>2026-12-08T00:34:23Z</updated>
+    <updated>2026-12-09T00:34:37Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Testing yourself from memory—by closing the book and recalling the main points—usually strengthens learning more than simply rereading the same passage.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Curiosity sticks when you generate a question before reading: write down what you expect a passage to explain, then notice which details answer it.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#6ce511ab9de3d37925a2c7ca2480e7be5fde4f0340ed6ac6f70bf5d2c2c7b90d</id>
+    <id>https://positivitybriefing.com/feed.atom#991c240b7167d52cf807330da7591807f1430b77d9b5cbb005cdc37503f587f0</id>
     <title>Hopeful</title>
-    <updated>2026-12-08T00:34:23Z</updated>
+    <updated>2026-12-09T00:34:37Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">The Harlem Renaissance brought writers, musicians and visual artists into a lively creative exchange; their work helped reshape American culture and still travels widely.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Tool libraries let neighbours borrow drills, sewing machines and other occasional-use kit; sharing access makes practical projects possible without everyone owning the same equipment.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#02d2cd55add539ce4c41a58517d8b55d8a6678cda50d6140ce02d039bc8683bf</id>
+    <id>https://positivitybriefing.com/feed.atom#bd9dc1cbcb4a708a368a4a657db8835abd5de9eb17f07b65577b77628d71e831</id>
     <title>Action</title>
-    <updated>2026-12-08T00:34:23Z</updated>
+    <updated>2026-12-09T00:34:37Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Try a tiny sound experiment: tap a mug gently with a spoon, then add water and tap again. Notice how the pitch changes as the mug’s vibration changes.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Spend four minutes clearing one small patch of a shared surface at home: return misplaced items, stack papers neatly and leave the space ready for its next use.</div>
     </content>
   </entry>
 </feed>
