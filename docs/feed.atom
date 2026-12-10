@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-09T00:34:37Z</updated>
+  <updated>2026-12-10T00:39:56Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#f578587f67cab8c1828f2f97aae0dfaecc11c2f4333ce107f1fa93398fe15833</id>
+    <id>https://positivitybriefing.com/feed.atom#a2fe67e9c33cb282ea90a62f5421aa89ce24e9f2a2783a0da2acbe43fe570195</id>
     <title>Useful</title>
-    <updated>2026-12-09T00:34:37Z</updated>
+    <updated>2026-12-10T00:39:56Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Curiosity sticks when you generate a question before reading: write down what you expect a passage to explain, then notice which details answer it.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A metal spoon feels colder than a wooden one at the same room temperature because it conducts heat from your hand away faster.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#991c240b7167d52cf807330da7591807f1430b77d9b5cbb005cdc37503f587f0</id>
+    <id>https://positivitybriefing.com/feed.atom#1bfe2e4b67c2b5a6b1ead85e3580aa7540eff00dd5d34d88db730f3d21310072</id>
     <title>Hopeful</title>
-    <updated>2026-12-09T00:34:37Z</updated>
+    <updated>2026-12-10T00:39:56Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Tool libraries let neighbours borrow drills, sewing machines and other occasional-use kit; sharing access makes practical projects possible without everyone owning the same equipment.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">During the Second World War, Britain’s Women’s Land Army helped keep farms working, showing how organised training and shared effort can sustain essential food supplies.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#bd9dc1cbcb4a708a368a4a657db8835abd5de9eb17f07b65577b77628d71e831</id>
+    <id>https://positivitybriefing.com/feed.atom#a56e9787518bb47053011ed0c3132195578b602952cf53a16b0a50418fe0fcda</id>
     <title>Action</title>
-    <updated>2026-12-09T00:34:37Z</updated>
+    <updated>2026-12-10T00:39:56Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Spend four minutes clearing one small patch of a shared surface at home: return misplaced items, stack papers neatly and leave the space ready for its next use.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Before cooking, check the fridge for a soon-to-wilt vegetable; chop it into an omelette, soup or pasta sauce rather than letting it go to waste.</div>
     </content>
   </entry>
 </feed>
