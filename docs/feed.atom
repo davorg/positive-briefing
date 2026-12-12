@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-11T00:39:32Z</updated>
+  <updated>2026-12-12T00:39:54Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#11917ae240854ebd2b8fd9dcc08cf37b6501a189e9c6e94688c08e209f18f085</id>
+    <id>https://positivitybriefing.com/feed.atom#d696ce8882efb086e574831761773128c73705a076e2f158b026c923ae5f1a8a</id>
     <title>Useful</title>
-    <updated>2026-12-11T00:39:32Z</updated>
+    <updated>2026-12-12T00:39:54Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">In a spreadsheet, freeze the header row so column names stay visible while you scroll: in Google Sheets, choose View, Freeze, then 1 row.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Try drawing a familiar object without lifting your pencil: the continuous line forces you to notice its shape and turns a routine sketch into a playful puzzle.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#7c23b43a853b5def866a568d04711f1e5e11e2ae2ea47e18fc48c486f3cc2a1b</id>
+    <id>https://positivitybriefing.com/feed.atom#bc6c74151d524a56c97c4f3fb11e682a5d893ee18f1f338525466caa41923748</id>
     <title>Hopeful</title>
-    <updated>2026-12-11T00:39:32Z</updated>
+    <updated>2026-12-12T00:39:54Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A shared household calendar can replace a tangle of reminder messages: everyone can see appointments and add changes, making everyday coordination easier.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Community fridges show neighbours can organise practical help together: local groups share surplus food, reduce waste and make essentials easier to access.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#40058a9c33da68067e063b70b60465346e7d5c6be97d8581fbef24361d395d70</id>
+    <id>https://positivitybriefing.com/feed.atom#7c755b3bbac6bd75a0ccef766a8a8b4153140d2d711ae0ff81853d3bb33fd014</id>
     <title>Action</title>
-    <updated>2026-12-11T00:39:32Z</updated>
+    <updated>2026-12-12T00:39:54Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Send a neighbour a short message asking how their week is going, then offer to pass on any useful local information you come across.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Pick any book nearby, open to a page at random and retell its first paragraph as a two-sentence tale from the viewpoint of a minor character.</div>
     </content>
   </entry>
 </feed>
