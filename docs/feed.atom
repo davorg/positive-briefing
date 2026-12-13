@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-12T00:39:54Z</updated>
+  <updated>2026-12-13T00:43:34Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#d696ce8882efb086e574831761773128c73705a076e2f158b026c923ae5f1a8a</id>
+    <id>https://positivitybriefing.com/feed.atom#7cd78db306044508df201c6b2c9835cab09849d603819063d781eb51afd835dd</id>
     <title>Useful</title>
-    <updated>2026-12-12T00:39:54Z</updated>
+    <updated>2026-12-13T00:43:34Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Try drawing a familiar object without lifting your pencil: the continuous line forces you to notice its shape and turns a routine sketch into a playful puzzle.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">When meeting a new neighbour, offering your name and one easy detail—such as which flat you’re in—gives them a natural way to remember and greet you later.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#bc6c74151d524a56c97c4f3fb11e682a5d893ee18f1f338525466caa41923748</id>
+    <id>https://positivitybriefing.com/feed.atom#3bbd43211d1fd4157eb159367c8a6f52776848f6dac4599c80600daf37fd8662</id>
     <title>Hopeful</title>
-    <updated>2026-12-12T00:39:54Z</updated>
+    <updated>2026-12-13T00:43:34Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Community fridges show neighbours can organise practical help together: local groups share surplus food, reduce waste and make essentials easier to access.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">The repair café movement, begun in the Netherlands in 2009, has spread internationally: volunteers help people mend household items, sharing skills while keeping useful things in service.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#7c755b3bbac6bd75a0ccef766a8a8b4153140d2d711ae0ff81853d3bb33fd014</id>
+    <id>https://positivitybriefing.com/feed.atom#4aa8c2bee92ee1e3ee465e68cc0f6476fd66ca765ee2367b38e3b13d6bfc8c55</id>
     <title>Action</title>
-    <updated>2026-12-12T00:39:54Z</updated>
+    <updated>2026-12-13T00:43:34Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Pick any book nearby, open to a page at random and retell its first paragraph as a two-sentence tale from the viewpoint of a minor character.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Choose one drawer at home, remove three misplaced items and put them where they belong; the whole reset can take less than five minutes.</div>
     </content>
   </entry>
 </feed>
