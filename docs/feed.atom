@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-13T00:43:34Z</updated>
+  <updated>2026-12-14T00:43:51Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#7cd78db306044508df201c6b2c9835cab09849d603819063d781eb51afd835dd</id>
+    <id>https://positivitybriefing.com/feed.atom#f736d514057b4a636bcb128986e64dce6947f157bd61d7bc43772366b9b08706</id>
     <title>Useful</title>
-    <updated>2026-12-13T00:43:34Z</updated>
+    <updated>2026-12-14T00:43:51Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">When meeting a new neighbour, offering your name and one easy detail—such as which flat you’re in—gives them a natural way to remember and greet you later.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">In a song, repeating a short motif with one small change—such as a higher final note—makes the return feel fresh while keeping it recognisable.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#3bbd43211d1fd4157eb159367c8a6f52776848f6dac4599c80600daf37fd8662</id>
+    <id>https://positivitybriefing.com/feed.atom#ea8cddf3fbcea99e429aba4ac034e0b82464bbf1b360093a22d4ab440594b82b</id>
     <title>Hopeful</title>
-    <updated>2026-12-13T00:43:34Z</updated>
+    <updated>2026-12-14T00:43:51Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">The repair café movement, begun in the Netherlands in 2009, has spread internationally: volunteers help people mend household items, sharing skills while keeping useful things in service.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Across many kitchens, stale bread becomes croutons, breadcrumbs or bread pudding: familiar recipes turn an overlooked leftover into something worth serving.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#4aa8c2bee92ee1e3ee465e68cc0f6476fd66ca765ee2367b38e3b13d6bfc8c55</id>
+    <id>https://positivitybriefing.com/feed.atom#8f1eec0926be5bb3b56a149a501b1bea4813b2be0eda4e214b24d682dfae3299</id>
     <title>Action</title>
-    <updated>2026-12-13T00:43:34Z</updated>
+    <updated>2026-12-14T00:43:51Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Choose one drawer at home, remove three misplaced items and put them where they belong; the whole reset can take less than five minutes.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Take a loose button from a shirt and secure it with a few stitches using thread already at home; it’s a quick repair that keeps the garment wearable.</div>
     </content>
   </entry>
 </feed>
