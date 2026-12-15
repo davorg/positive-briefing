@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-14T00:43:51Z</updated>
+  <updated>2026-12-15T00:40:37Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#f736d514057b4a636bcb128986e64dce6947f157bd61d7bc43772366b9b08706</id>
+    <id>https://positivitybriefing.com/feed.atom#64fafbb70dc02b1a8ec2c59e03c5433fe4798933116f751757ed2f37583e7b52</id>
     <title>Useful</title>
-    <updated>2026-12-14T00:43:51Z</updated>
+    <updated>2026-12-15T00:40:37Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">In a song, repeating a short motif with one small change—such as a higher final note—makes the return feel fresh while keeping it recognisable.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Earthworms pull fallen leaves into the soil and help mix organic matter through it; leaving a patch of autumn leaves undisturbed can feed this quiet recycling.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#ea8cddf3fbcea99e429aba4ac034e0b82464bbf1b360093a22d4ab440594b82b</id>
+    <id>https://positivitybriefing.com/feed.atom#c80b687d9ba4ab896eed3db3f18b62920e103e8896798a1d46fe52cd0c71a351</id>
     <title>Hopeful</title>
-    <updated>2026-12-14T00:43:51Z</updated>
+    <updated>2026-12-15T00:40:37Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Across many kitchens, stale bread becomes croutons, breadcrumbs or bread pudding: familiar recipes turn an overlooked leftover into something worth serving.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A shared tool library lets neighbours borrow rarely used kit instead of each buying their own; lending shelves make practical cooperation visible on an ordinary street.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#8f1eec0926be5bb3b56a149a501b1bea4813b2be0eda4e214b24d682dfae3299</id>
+    <id>https://positivitybriefing.com/feed.atom#0d92a472deae054e9375ba466f04dd0ef2559bd13a2196e68276bbef9ab18f98</id>
     <title>Action</title>
-    <updated>2026-12-14T00:43:51Z</updated>
+    <updated>2026-12-15T00:40:37Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Take a loose button from a shirt and secure it with a few stitches using thread already at home; it’s a quick repair that keeps the garment wearable.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Choose a word you like, then invent a two-sentence tale in which it appears twice, with a different meaning each time. Say it aloud or jot it down.</div>
     </content>
   </entry>
 </feed>
