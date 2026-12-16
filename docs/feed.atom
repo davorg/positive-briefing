@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-15T00:40:37Z</updated>
+  <updated>2026-12-16T00:33:48Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#64fafbb70dc02b1a8ec2c59e03c5433fe4798933116f751757ed2f37583e7b52</id>
+    <id>https://positivitybriefing.com/feed.atom#5b5735da017bbd156de3f83d8991568ad8c9c208b9a583b6fd9b32b34f5476ff</id>
     <title>Useful</title>
-    <updated>2026-12-15T00:40:37Z</updated>
+    <updated>2026-12-16T00:33:48Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Earthworms pull fallen leaves into the soil and help mix organic matter through it; leaving a patch of autumn leaves undisturbed can feed this quiet recycling.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">In a drawing, changing the size of one object can suggest distance: make nearby things larger and faraway ones smaller, even with just pencil and paper.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#c80b687d9ba4ab896eed3db3f18b62920e103e8896798a1d46fe52cd0c71a351</id>
+    <id>https://positivitybriefing.com/feed.atom#5bb3be93d79afb3ef0fe8e775ff4aef6830da9f21ec5caee8f454b883f30dcd5</id>
     <title>Hopeful</title>
-    <updated>2026-12-15T00:40:37Z</updated>
+    <updated>2026-12-16T00:33:48Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A shared tool library lets neighbours borrow rarely used kit instead of each buying their own; lending shelves make practical cooperation visible on an ordinary street.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Free software such as Audacity lets people record and edit sound without specialist kit; a curious beginner can learn useful audio skills and share them widely.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#0d92a472deae054e9375ba466f04dd0ef2559bd13a2196e68276bbef9ab18f98</id>
+    <id>https://positivitybriefing.com/feed.atom#2f56d730d75485372c2732b6e81b664c5170d8a0fa62aadb8929fb4287c2654a</id>
     <title>Action</title>
-    <updated>2026-12-15T00:40:37Z</updated>
+    <updated>2026-12-16T00:33:48Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Choose a word you like, then invent a two-sentence tale in which it appears twice, with a different meaning each time. Say it aloud or jot it down.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Rub a balloon on dry hair for a few seconds, then hold it near tiny scraps of paper and watch static electricity tug them upwards.</div>
     </content>
   </entry>
 </feed>
