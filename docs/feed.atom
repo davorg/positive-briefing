@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-17T00:30:10Z</updated>
+  <updated>2026-12-18T00:31:10Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#ae6677779ec00d81c660ec42a07a5191dbcd0373715cc981900cb80640862e5c</id>
+    <id>https://positivitybriefing.com/feed.atom#d19997dc4e071315d358c36ec2b496cf416ba7c78c598dd6df1fc4a4d48e81bd</id>
     <title>Useful</title>
-    <updated>2026-12-17T00:30:10Z</updated>
+    <updated>2026-12-18T00:31:10Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Medieval builders used full-size drawings scratched onto plaster floors to plan stonework; surviving tracing floors reveal how teams shared precise designs without paper blueprints.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A loose wooden chair joint can often be tightened by cleaning away old glue, applying fresh wood glue, then clamping the joint until it sets; avoid forcing a wobbly screw.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#3247730f1bae114f7e84d9f4a39568b08ce8cb1a3363a7d916bf66880f1ee708</id>
+    <id>https://positivitybriefing.com/feed.atom#8de94a2ba7ff318e03be525a4d9cd35f734e7213648284781a0d21742b133a6b</id>
     <title>Hopeful</title>
-    <updated>2026-12-17T00:30:10Z</updated>
+    <updated>2026-12-18T00:31:10Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A sourdough starter shows cooperation at microscopic scale: yeasts and bacteria transform flour and water, making bread rise through fermentation that people have harnessed for millennia.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Community fridges show neighbours turning surplus into shared support: people leave usable food for others, helping prevent waste while making everyday generosity practical and local.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#9a1582d399ebfbac0d0718572fa4a11505720487bccea5ea5fcb7a1d0e2346af</id>
+    <id>https://positivitybriefing.com/feed.atom#bafa51eb29acaa26944b0714ea592e7379ab04365081771cdc01f3217ab35e60</id>
     <title>Action</title>
-    <updated>2026-12-17T00:30:10Z</updated>
+    <updated>2026-12-18T00:31:10Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">In under five minutes, open any book and retell one paragraph aloud as if a different character were narrating it; notice how the story’s mood shifts.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Choose a familiar object nearby and invent a two-sentence origin story for it, then give it a title; the whole tale takes less than five minutes.</div>
     </content>
   </entry>
 </feed>
