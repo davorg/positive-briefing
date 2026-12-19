@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-18T00:31:10Z</updated>
+  <updated>2026-12-19T00:29:17Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#d19997dc4e071315d358c36ec2b496cf416ba7c78c598dd6df1fc4a4d48e81bd</id>
+    <id>https://positivitybriefing.com/feed.atom#2b3251b3ca364c67b9c7bcd71e05f8f944b9fac7bbfde45deba1bae95f0e7bf8</id>
     <title>Useful</title>
-    <updated>2026-12-18T00:31:10Z</updated>
+    <updated>2026-12-19T00:29:17Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A loose wooden chair joint can often be tightened by cleaning away old glue, applying fresh wood glue, then clamping the joint until it sets; avoid forcing a wobbly screw.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">In dialogue, a character’s distinctive word choice can reveal background and mood without explanation; read each line aloud to check it sounds like that person, not the author.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#8de94a2ba7ff318e03be525a4d9cd35f734e7213648284781a0d21742b133a6b</id>
+    <id>https://positivitybriefing.com/feed.atom#1138dc0ab0429e421d67c8bd6d8d286d9fa1d31191a6392a2aaf2f91044c49ea</id>
     <title>Hopeful</title>
-    <updated>2026-12-18T00:31:10Z</updated>
+    <updated>2026-12-19T00:29:17Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Community fridges show neighbours turning surplus into shared support: people leave usable food for others, helping prevent waste while making everyday generosity practical and local.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Visible mending, from Japanese sashiko stitching to modern repair cafés, gives worn textiles a longer life and turns practical skill into something people can share.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#bafa51eb29acaa26944b0714ea592e7379ab04365081771cdc01f3217ab35e60</id>
+    <id>https://positivitybriefing.com/feed.atom#d9d5d1da37482c7c2114192aa4a5c3d46555c633582f8e2254e7a1fa5461942c</id>
     <title>Action</title>
-    <updated>2026-12-18T00:31:10Z</updated>
+    <updated>2026-12-19T00:29:17Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Choose a familiar object nearby and invent a two-sentence origin story for it, then give it a title; the whole tale takes less than five minutes.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">For two minutes, stand quietly by a window or outside and note which birds you can hear; listen for changes in pitch, rhythm and direction.</div>
     </content>
   </entry>
 </feed>
