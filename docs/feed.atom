@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-20T00:31:19Z</updated>
+  <updated>2026-12-21T00:37:19Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#7766e198484d608ef40711313ed6a352aaee6e0af3240940d1b6e47bf1b465e4</id>
+    <id>https://positivitybriefing.com/feed.atom#eb9bbe856b36ec188b65fe4164d877f8178947b0ae909efdf9ed37e738c3e2df</id>
     <title>Useful</title>
-    <updated>2026-12-20T00:31:19Z</updated>
+    <updated>2026-12-21T00:37:19Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A small tray by the front door can corral keys and post; giving each item a fixed landing place makes the daily search much shorter.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">In a library, a quiet study room may be bookable for free; check the desk or website, as rules and booking times vary by branch.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#e130e31e3b3713b8627a114be2dc4a043bed3be8a0106ecfe0b108b357f67651</id>
+    <id>https://positivitybriefing.com/feed.atom#65977eda4356fcfc78656fd03f418d8889a275fe6ff7f67b1e2b2d2d2731149a</id>
     <title>Hopeful</title>
-    <updated>2026-12-20T00:31:19Z</updated>
+    <updated>2026-12-21T00:37:19Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Tool libraries let neighbours borrow drills and other rarely used kit, sharing useful equipment without every household needing to own its own.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Repair cafés bring volunteers and neighbours together to mend household items, keeping useful things in service and passing practical skills between people.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#2797be209b63f5ba6a3fc3a0f0b7a6990eaef40766a240dec2e67d094df64f9e</id>
+    <id>https://positivitybriefing.com/feed.atom#4ba0190b30f11b318a58238bcffd55fe1356a67e4d0abbaeeea31a5ec950db22</id>
     <title>Action</title>
-    <updated>2026-12-20T00:31:19Z</updated>
+    <updated>2026-12-21T00:37:19Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Before making breakfast, check the fridge for a ripe piece of fruit; chop it into porridge or yoghurt so it gets eaten rather than forgotten.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Try a two-minute sound test: tap a mug gently with a spoon, then add water and tap again. Notice how the pitch changes as the water level rises.</div>
     </content>
   </entry>
 </feed>
