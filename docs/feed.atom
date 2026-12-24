@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-23T00:30:45Z</updated>
+  <updated>2026-12-24T00:31:03Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#f547998968509c939075a7f2684f8c1339c3bd4e953f737ffc95956751bfed0d</id>
+    <id>https://positivitybriefing.com/feed.atom#2d4458239d01e0ac5cf8226dd889526b7f11700d342e7a160d9509d241ec144c</id>
     <title>Useful</title>
-    <updated>2026-12-23T00:30:45Z</updated>
+    <updated>2026-12-24T00:31:03Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A stuck zip often needs cleaning, not force: brush grit from its teeth with an old toothbrush, then rub a little candle wax along them.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A simple way to make a tune feel playful: repeat a short phrase, then change just its final note. The familiar pattern makes the surprise easy to hear.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#80b214b6d7049dff786ed7ebcef381dafcc11b03d62fb4142e926e82ba35c183</id>
+    <id>https://positivitybriefing.com/feed.atom#097486d9d1a5ca9d46160012191c99b1095740a87a76b8af30b9af1bdc795d33</id>
     <title>Hopeful</title>
-    <updated>2026-12-23T00:30:45Z</updated>
+    <updated>2026-12-24T00:31:03Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">The Harlem Renaissance brought writers, musicians and visual artists into a lively shared scene; their cross-pollination helped jazz, poetry and painting find new forms.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Many homes already contain useful repair knowledge: tool libraries let neighbours borrow equipment and share skills, making occasional jobs possible without everyone buying their own kit.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#e9e0a157a43bc565cb32dddb0aecea12ef3f43a2381206278a73957690aa7dd7</id>
+    <id>https://positivitybriefing.com/feed.atom#213914237759e0d0052d74b7a9ba3b5395c1b9868cc954df1bc7ff8d0c05fcc4</id>
     <title>Action</title>
-    <updated>2026-12-23T00:30:45Z</updated>
+    <updated>2026-12-24T00:31:03Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Pick any book nearby, open a page at random and retell its first paragraph as a tiny mystery in three sentences; give it a title.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">In a library or other public space, notice one item marked for shared use and return it neatly to its place, ready for the next person.</div>
     </content>
   </entry>
 </feed>
