@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-24T00:31:03Z</updated>
+  <updated>2026-12-25T00:31:01Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#2d4458239d01e0ac5cf8226dd889526b7f11700d342e7a160d9509d241ec144c</id>
+    <id>https://positivitybriefing.com/feed.atom#cbd06e84b0fc3a2a7b9cca22d657f68d6a88a5973821463f21e0da48ab02468b</id>
     <title>Useful</title>
-    <updated>2026-12-24T00:31:03Z</updated>
+    <updated>2026-12-25T00:31:01Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">A simple way to make a tune feel playful: repeat a short phrase, then change just its final note. The familiar pattern makes the surprise easy to hear.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">For a squeaky wooden drawer, rub the runners lightly with a candle stub; the wax reduces friction without the mess of oil.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#097486d9d1a5ca9d46160012191c99b1095740a87a76b8af30b9af1bdc795d33</id>
+    <id>https://positivitybriefing.com/feed.atom#700f612bbd0fe82ed23d2f8f4245242a54a9e7e1a28687e0832318f2f763d9ee</id>
     <title>Hopeful</title>
-    <updated>2026-12-24T00:31:03Z</updated>
+    <updated>2026-12-25T00:31:01Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Many homes already contain useful repair knowledge: tool libraries let neighbours borrow equipment and share skills, making occasional jobs possible without everyone buying their own kit.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">The Oxford English Dictionary grew through contributions from thousands of volunteer readers, showing how patient collaboration can build a lasting work of scholarship.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#213914237759e0d0052d74b7a9ba3b5395c1b9868cc954df1bc7ff8d0c05fcc4</id>
+    <id>https://positivitybriefing.com/feed.atom#dff9e09967e26299b3f0666f54913c5992963cadd8569e96cb6dd1e617321345</id>
     <title>Action</title>
-    <updated>2026-12-24T00:31:03Z</updated>
+    <updated>2026-12-25T00:31:01Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">In a library or other public space, notice one item marked for shared use and return it neatly to its place, ready for the next person.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Pick a word you’ve heard recently and try to recall its meaning, origin or a sentence using it; then check your memory against what you know.</div>
     </content>
   </entry>
 </feed>
