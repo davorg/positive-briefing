@@ -3,37 +3,37 @@
   <id>https://positivitybriefing.com/feed.atom</id>
   <title>Positivity Briefing</title>
   <subtitle>Something useful. Something hopeful. One small thing you can do today.</subtitle>
-  <updated>2026-12-25T00:31:01Z</updated>
+  <updated>2026-12-26T00:31:05Z</updated>
   <link rel="self" href="https://positivitybriefing.com/feed.atom" type="application/atom+xml"/>
   <link rel="alternate" href="https://positivitybriefing.com/" type="text/html"/>
   <author>
     <name>Dave Cross</name>
   </author>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#cbd06e84b0fc3a2a7b9cca22d657f68d6a88a5973821463f21e0da48ab02468b</id>
+    <id>https://positivitybriefing.com/feed.atom#6bdc31788ff92337a555a49033a5bba244c7e61d7dc668b4cebd0146e9906b11</id>
     <title>Useful</title>
-    <updated>2026-12-25T00:31:01Z</updated>
+    <updated>2026-12-26T00:31:05Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-1" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">For a squeaky wooden drawer, rub the runners lightly with a candle stub; the wax reduces friction without the mess of oil.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">A loose screw in particleboard often grips better if you pack the hole with wooden cocktail-stick fragments and a little PVA glue, then let it dry before refitting.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#700f612bbd0fe82ed23d2f8f4245242a54a9e7e1a28687e0832318f2f763d9ee</id>
+    <id>https://positivitybriefing.com/feed.atom#00c2c7965220c45dafaefb0a5a69637af10ec943948a0faa5bcb69641c064f56</id>
     <title>Hopeful</title>
-    <updated>2026-12-25T00:31:01Z</updated>
+    <updated>2026-12-26T00:31:05Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-2" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">The Oxford English Dictionary grew through contributions from thousands of volunteer readers, showing how patient collaboration can build a lasting work of scholarship.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Medieval builders raised vast stone roofs with ingenious timber scaffolds and lifting devices; surviving cathedrals show how skilled teams solved engineering problems without modern machinery.</div>
     </content>
   </entry>
   <entry>
-    <id>https://positivitybriefing.com/feed.atom#dff9e09967e26299b3f0666f54913c5992963cadd8569e96cb6dd1e617321345</id>
+    <id>https://positivitybriefing.com/feed.atom#e229c3d2425e343efb48160c5e9ab8110a735df80f9f1095ef50f4c1d170c226</id>
     <title>Action</title>
-    <updated>2026-12-25T00:31:01Z</updated>
+    <updated>2026-12-26T00:31:05Z</updated>
     <link rel="alternate" href="https://positivitybriefing.com/#item-3" type="text/html"/>
     <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">Pick a word you’ve heard recently and try to recall its meaning, origin or a sentence using it; then check your memory against what you know.</div>
+      <div xmlns="http://www.w3.org/1999/xhtml">Think of a familiar street or building: name one feature that hints at its past use, then mentally invent a question you’d ask someone who worked there.</div>
     </content>
   </entry>
 </feed>
